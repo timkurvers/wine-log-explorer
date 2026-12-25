@@ -40,20 +40,20 @@
     "react-window": "^1.8.10",
     "typescript": "^5.5.3",
     "use-async-effect": "^2.2.7",
-    "vite-node": "^2.0.3"
+    "vite-node": "^6.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.7.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
-    "@vitest/coverage-v8": "^2.0.4",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9.7.0",
     "eslint-plugin-react": "^7.35.0",
     "globals": "^15.8.0",
     "prettier": "3.3.2",
     "typescript-eslint": "^8.0.0-alpha.54",
-    "vite": "^5.3.3",
-    "vitest": "^2.0.2"
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20.12.x"
